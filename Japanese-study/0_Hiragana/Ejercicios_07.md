@@ -1,203 +1,242 @@
-# Día 7 — Resultados de la práctica de japonés
+# Día 7 — Práctica de japonés
 
 **Tema:** Construcción de oraciones y comprensión lectora  
-**Resultado final:** 99/102 ejercicios  
-**Calificación:** 97.1 %
+**Resultado:** 99/102 — 97.1%
+
+## Progreso general
+
+```text
+███████████████████░ 97.1%
+```
+
+## Parte 1 — Hiragana a Romaji (15/15)
+
+| N.º | Japonés | Mi respuesta | Evaluación |
+|---:|---|---|:---:|
+| 1 | ねこ | Neko | ✔ |
+| 2 | いぬ | inu | ✔ |
+| 3 | ともだち | Tomodachi | ✔ |
+| 4 | がっこう | Gakkou | ✔ |
+| 5 | こうえん | kouen | ✔ |
+| 6 | せんせい | Sensei | ✔ |
+| 7 | りんご | Ringo | ✔ |
+| 8 | みず | Mizu | ✔ |
+| 9 | おちゃ | Ocha | ✔ |
+| 10 | へや | Heya | ✔ |
+| 11 | わたし | watashi | ✔ |
+| 12 | にほん | Nihon | ✔ |
+| 13 | ごはん | Gohan | ✔ |
+| 14 | ほん | Hon | ✔ |
+| 15 | がくせい | Gakusei | ✔ |
+
+**Observación:** ¡Perfecto! Reconociste correctamente las 15 palabras. Se nota que tienes un buen dominio del vocabulario básico en hiragana.
+
+## Parte 2 — Romaji a Hiragana (10/10)
+
+| N.º | Romaji | Mi respuesta | Evaluación |
+|---:|---|---|:---:|
+| 16 | neko | ねこ | ✔ |
+| 17 | inu | いぬ | ✔ |
+| 18 | tomodachi | ともだち | ✔ |
+| 19 | mizu | みず | ✔ |
+| 20 | hon | ほん | ✔ |
+| 21 | ringo | りんご | ✔ |
+| 22 | watashi | わたし | ✔ |
+| 23 | ocha | おちゃ | ✔ |
+| 24 | sensei | せんせい | ✔ |
+| 25 | heya | へや | ✔ |
+
+**Observación:** Todas las conversiones fueron correctas. No hay errores que reforzar en esta sección.
+
+## Parte 3 — Relacionar oraciones con su significado (15/15)
+
+| N.º | Japonés | Mi respuesta | Evaluación |
+|---:|---|---|:---:|
+| 26 | わたしは がくせいです。 | B | ✔ |
+| 27 | ねこが へやに います。 | A | ✔ |
+| 28 | みずを のみます。 | B | ✔ |
+| 29 | ともだちと いきます。 | A | ✔ |
+| 30 | ほんを よみます。 | C | ✔ |
+| 31 | いぬは いえに います。 | A | ✔ |
+| 32 | がっこうで べんきょうします。 | B | ✔ |
+| 33 | わたしも いきます。 | C | ✔ |
+| 34 | りんごを たべます。 | B | ✔ |
+| 35 | せんせいが きます。 | A | ✔ |
+| 36 | わたしの ほんです。 | B | ✔ |
+| 37 | にほんへ いきます。 | C | ✔ |
+| 38 | おちゃを のみます。 | A | ✔ |
+| 39 | ともだちも がっこうへ いきます。 | A | ✔ |
+| 40 | こうえんで あそびます。 | B | ✔ |
+
+**Observación:** ¡Excelente! Comprendiste correctamente todas las oraciones y sus significados. Especialmente importante es que reconociste el uso de と (compañía), も (también) y の (posesión).
+
+## Parte 4 — Elegir la oración correcta (14/15)
+
+| N.º | Significado | Mi respuesta | Evaluación |
+|---:|---|---|:---:|
+| 41 | Yo soy estudiante. | A | ✔ |
+| 42 | Bebo agua. | B | ✔ |
+| 43 | Voy a la escuela. | A | ✔ |
+| 44 | El gato está en la habitación. | A | ✔ |
+| 45 | Leo un libro en la escuela. | B | ✔ |
+| 46 | Voy con mi amigo. | A | ✔ |
+| 47 | Yo también voy. | A | ✔ |
+| 48 | El perro está en casa. | A | ✔ |
+| 49 | Como una manzana. | A | ✔ |
+| 50 | Es mi libro. | A | ✔ |
+| 51 | El profesor viene. | A | ✔ |
+| 52 | Estudio en casa. | A | ✔ |
+| 53 | El amigo también come. | A | ✔ |
+| 54 | Voy a Japón. | B | ✘ A |
+| 55 | El gato bebe agua. | A | ✔ |
+
+**Error que debes revisar:**
+
+- **54 — へ (he):** indica dirección o destino. La oración correcta es にほんへ いきます。 (Voy a Japón).
+- Tu respuesta fue にほんで いきます。 La partícula で indica el lugar donde se realiza una acción, no el destino en este caso.
+
+Recuerda:
+- にほんへ いきます。 = Voy a Japón.
+- にほんで べんきょうします。 = Estudio en Japón.
+
+## Parte 5 — Construcción de oraciones (15/15)
+
+| N.º | Palabras desordenadas | Mi respuesta | Evaluación |
+|---:|---|---|:---:|
+| 56 | です / わたしは / がくせい | Watashi wa gakusei desu | ✔ |
+| 57 | のみます / みずを / わたしは | Watashi wa mizu o nomimasu | ✔ |
+| 58 | います / ねこが / へやに | Neko ga heya ni imasu | ✔ |
+| 59 | いきます / ともだちと / わたしは | Watashi wa tomodachi to ikimasu | ✔ |
+| 60 | よみます / ほんを / あなたは | Anata wa hon o yomimasu | ✔ |
+| 61 | たべます / りんごを / ともだちは | Tomodachi wa ringo o tabemasu | ✔ |
+| 62 | います / いぬが / いえに | Inu ga ie ni imasu | ✔ |
+| 63 | べんきょうします / わたしは / がっこうで | Watashi wa gakkou de benkyou shimasu | ✔ |
+| 64 | のみます / おちゃを / せんせいは | Sensei wa ocha o nomimasu | ✔ |
+| 65 | いきます / にほんへ / ともだちは | Tomodachi wa nihon e ikimasu | ✔ |
+| 66 | ほんです / わたしの / これは | Kore wa watashi no hon desu | ✔ |
+| 67 | います / ねこが / こうえんに | Neko ga kouen ni imasu | ✔ |
+| 68 | たべます / ごはんを / わたしは | Watashi wa gohan o tabemasu | ✔ |
+| 69 | いきます / あなたも / がっこうへ | Anata mo gakkou e ikimasu | ✔ |
+| 70 | よみます / ともだちと / わたしは / ほんを | Watashi wa tomodachi to hon o yomimasu | ✔ |
+
+**Observación:** ¡Muy buen trabajo! Ordenaste correctamente todas las oraciones, incluyendo las que contienen varias partículas.
+
+**Nota:** Aunque escribiste las respuestas en romaji en lugar de hiragana, no se descontaron puntos porque el objetivo principal de esta sección era evaluar la construcción y el orden de las palabras. En futuras prácticas seguiremos reforzando la escritura en hiragana.
+
+## Parte 6 — Lectura y comprensión (15/15)
+
+| N.º | Pregunta | Mi respuesta | Evaluación |
+|---:|---|---|:---:|
+| 71 | ¿Qué bebe? | Mizu - agua | ✔ |
+| 72 | ¿Dónde está el gato? | Heya - habitación | ✔ |
+| 73 | ¿Con quién va? | Tomodashi - amigo | ✔ |
+| 74 | ¿Qué hace? | Yomimasu - leer | ✔ |
+| 75 | ¿Dónde está el perro? | Ie - casa | ✔ |
+| 76 | ¿Qué hace también? | Nomimasu - beber | ✔ |
+| 77 | ¿Quién viene? | Sensei - profesor | ✔ |
+| 78 | ¿Qué come el amigo? | Ringo - manzana | ✔ |
+| 79 | ¿Dónde estudia? | Gakkou - escuela | ✔ |
+| 80 | ¿A dónde va también? | Nihon - Japón | ✔ |
+| 81 | ¿De quién es el libro? | Watashi no - mi | ✔ |
+| 82 | ¿Qué bebe el gato? | Mizu - agua | ✔ |
+| 83 | ¿Dónde está el amigo? | Kouen - parque | ✔ |
+| 84 | ¿Qué come? | Gohan - arroz | ✔ |
+| 85 | ¿Con quién va a la escuela? | Sensei - profesor | ✔ |
+
+**Observación:** ¡Perfecto! Comprendiste todas las oraciones y localizaste correctamente la información solicitada. En esta sección también se aceptaron las respuestas en romaji y español.
+
+## Parte 7 — Lectura de pequeños textos (12/12)
+
+### Texto A
+
+| N.º | Pregunta | Mi respuesta | Evaluación |
+|---:|---|---|:---:|
+| 86 | ¿Qué es la persona? | Gakusei - estudiante | ✔ |
+| 87 | ¿A dónde va? | Gakou - escuela | ✔ |
+| 88 | ¿Qué hace en la escuela? | Hon o yomimasu - leer un libro | ✔ |
+
+### Texto B
+
+| N.º | Pregunta | Mi respuesta | Evaluación |
+|---:|---|---|:---:|
+| 89 | ¿Qué animal aparece? | Neko - gato | ✔ |
+| 90 | ¿Dónde está? | Heya - habitación | ✔ |
+| 91 | ¿Qué bebe? | Mizu - agua | ✔ |
+
+### Texto C
+
+| N.º | Pregunta | Mi respuesta | Evaluación |
+|---:|---|---|:---:|
+| 92 | ¿Con quién va al parque? | Tomodashi - amigo | ✔ |
+| 93 | ¿Qué come en el parque? | Ringo - manzana | ✔ |
+| 94 | ¿Quién más come manzana? | Mo - ambos | ✔ |
+
+### Texto D
+
+| N.º | Pregunta | Mi respuesta | Evaluación |
+|---:|---|---|:---:|
+| 95 | ¿Dónde está el profesor? | Gakkou - escuela | ✔ |
+| 96 | ¿Qué hace el profesor? | Hon o yomimasu - leer un libro | ✔ |
+| 97 | ¿Qué hacen tanto el profesor como la persona que habla? | Mo / yomimasu - leer ambos un libro | ✔ |
+
+**Observación:** Excelente comprensión de los cuatro textos. Lograste relacionar la información de varias oraciones sin confundirte.
+
+Hay dos pequeños detalles de escritura que conviene recordar:
+
+- ともだち se escribe *tomodachi*, no *tomodashi*.
+- がっこう se escribe *gakkou*, con doble k.
+
+No se descontaron puntos porque las palabras y sus significados fueron identificados correctamente.
+
+## Parte 8 — Comprensión y construcción final (3/5)
+
+| N.º | Japonés | Mi respuesta | Evaluación |
+|---:|---|---|:---:|
+| 98 | わたしは ともだちと ほんを よみます。 | Leer un libro con su amigo | ✔ |
+| 99 | ねこは いえに います。 | Heya - habitación | ✘ Ie - casa |
+| 100 | あなたは こうえんで みずを のみます。 | Kouen - parque | ✔ |
+| 101 | ともだちも がっこうへ いきます。 | Tomodashi - amigo | ✔ |
+| 102 | わたしは せんせいと にほんへ いきます。 | Nihon - Japón | ✘ Con el profesor, a Japón |
+
+**Errores que debes revisar:**
+
+- **99 — いえ (ie):** significa casa, mientras que へや (heya) significa habitación. La oración indica que el gato está en casa.
+- **102 — Respuesta incompleta:** la pregunta solicitaba dos datos. せんせいと significa con el profesor y にほんへ significa a Japón. La respuesta completa es: «Voy a Japón con el profesor».
 
 ---
 
-## 1. Resumen general
+## Resumen final
 
-| Estadística | Resultado |
+| Categoría | Resultado |
 |---|---:|
-| Total de ejercicios | 102 |
-| Respuestas correctas | 99 |
-| Respuestas incorrectas o incompletas | 3 |
-| Porcentaje de acierto | 97.1 % |
+| Aciertos | 99 |
+| Errores o respuestas incompletas | 3 |
+| Total | 102 |
+| Porcentaje | 97.1 % |
 
-### Progreso general
+### Tabla de refuerzo
 
-```text
-███████████████████░ 97.1 %
-```
+| N.º | Tema | Respuesta correcta |
+|---:|---|---|
+| 54 | にほん ___ いきます | へ |
+| 99 | ねこは いえに います | El gato está en casa |
+| 102 | わたしは せんせいと にほんへ いきます | Voy a Japón con el profesor |
 
----
+### Observaciones generales
 
-## 2. Resultados por sección
+1. **Hiragana:** excelente reconocimiento y conversión de palabras.
+2. **Partículas:** buen dominio de las partículas estudiadas, con un pequeño error al diferenciar へ y で.
+3. **Construcción:** ordenaste correctamente todas las oraciones.
+4. **Comprensión:** excelente resultado tanto en oraciones individuales como en textos completos.
+5. **Vocabulario:** reforzar la diferencia entre いえ y へや.
+6. **Respuestas completas:** prestar atención a las preguntas que solicitan dos datos diferentes.
 
-| Parte | Ejercicios | Correctos | Porcentaje |
-|---|---:|---:|---:|
-| 1. Hiragana → Romaji | 15 | 15 | 100 % |
-| 2. Romaji → Hiragana | 10 | 10 | 100 % |
-| 3. Relacionar significados | 15 | 15 | 100 % |
-| 4. Elegir oración correcta | 15 | 14 | 93.3 % |
-| 5. Construcción de oraciones | 15 | 15 | 100 % |
-| 6. Lectura y comprensión | 15 | 15 | 100 % |
-| 7. Lectura de pequeños textos | 12 | 12 | 100 % |
-| 8. Comprensión y construcción final | 5 | 3 | 60 % |
-| **Total** | **102** | **99** | **97.1 %** |
+### Objetivos para el Día 8
 
-### Barras de progreso por sección
-
-**Parte 1 — Hiragana → Romaji**
-```text
-██████████ 100 %
-```
-
-**Parte 2 — Romaji → Hiragana**
-```text
-██████████ 100 %
-```
-
-**Parte 3 — Relacionar oraciones con su significado**
-```text
-██████████ 100 %
-```
-
-**Parte 4 — Elegir la oración corSrecta**
-```text
-█████████░ 93.3 %
-```
-
-**Parte 5 — Construcción de oraciones**
-```text
-██████████ 100 %
-```
-
-**Parte 6 — Lectura y comprensión**
-```text
-██████████ 100 %
-```
-
-**Parte 7 — Lectura de pequeños textos**
-```text
-██████████ 100 %
-```
-
-**Parte 8 — Comprensión y construcción final**
-```text
-██████░░░░ 60 %
-```
-
----
-
-## 3. Errores y correcciones
-
-### Error 1 — Ejercicio 54
-
-**Parte:** 4 — Elegir la oración correcta.
-
-- Significado: Voy a Japón.
-- Mi respuesta: B — にほんで いきます。
-- Respuesta correcta: A — にほんへ いきます。
-
-**Explicación:**
-
-- へ indica dirección o destino.
-- で indica el lugar donde se realiza una acción.
-
-La forma correcta es:
-
-```text
-にほんへ いきます。
-Voy a Japón.
-```
-
-### Error 2 — Ejercicio 99
-
-**Parte:** 8 — Comprensión y construcción final.
-
-- Oración: ねこは いえに います。
-- Mi respuesta: Heya — habitación.
-- Respuesta correcta: Ie — casa.
-
-**Vocabulario:**
-
-| Japonés | Romaji | Significado |
-|---|---|---|
-| いえ | Ie | Casa |
-| へや | Heya | Habitación |
-
-La oración significa:
-
-```text
-El gato está en casa.
-```
-
-### Error 3 — Ejercicio 102
-
-**Parte:** 8 — Comprensión y construcción final.
-
-- Oración: わたしは せんせいと にほんへ いきます。
-- Mi respuesta: Nihon — Japón.
-- Respuesta completa: Voy a Japón con el profesor.
-
-La pregunta solicitaba dos datos:
-
-| Pregunta | Respuesta |
-|---|---|
-| ¿Con quién? | せんせいと — Con el profesor |
-| ¿A dónde? | にほんへ — A Japón |
-
----
-
-## 4. Observaciones adicionales
-
-Estas respuestas no se descontaron de la calificación, pero conviene corregirlas:
-
-| Ejercicio | Mi respuesta | Forma correcta |
-|---|---|---|
-| 73 | Tomodashi | Tomodachi |
-| 87 | Gakou | Gakkou |
-| 92 | Tomodashi | Tomodachi |
-| 94 | Mo — ambos | También el amigo |
-
-### Recordatorios
-
-- ともだち (Tomodachi): amigo.
-- がっこう (Gakkou): escuela.
-- も (Mo): también.
-
-**Nota:** En la Parte 5, las oraciones se construyeron correctamente, pero se respondieron en romaji en lugar de hiragana. Se reconoció el orden y la estructura, por lo que no se descontaron puntos.
-
----
-
-## 5. Evaluación del progreso
-
-### Fortalezas
-
-- Reconocimiento de hiragana: 100 %.
-- Conversión de romaji a hiragana: 100 %.
-- Comprensión de oraciones: 100 %.
-- Relación entre japonés y español: 100 %.
-- Orden y construcción de oraciones: 100 %.
-- Comprensión de pequeños textos: 100 %.
-
-### Aspectos por reforzar
-
-1. Diferenciar に, で y へ.
-2. Reforzar el vocabulario espacial: いえ y へや.
-3. Distinguir と (compañía) y も (también).
-4. Practicar la escritura de oraciones completas en hiragana.
-5. Responder preguntas que solicitan más de un dato.
-
----
-
-## 6. Objetivos para el Día 8
-
-- Continuar reforzando las partículas ya estudiadas.
+- Seguir practicando las partículas ya estudiadas, especialmente に, で y へ.
+- Mantener ejercicios de construcción y ordenamiento de oraciones.
 - Aumentar progresivamente la dificultad de los textos de lectura.
-- Mantener ejercicios de ordenar oraciones.
-- Practicar más preguntas de comprensión que relacionen varias oraciones.
-- Reforzar la escritura en hiragana.
-- Consolidar la diferencia entre に, で y へ.
+- Incluir más preguntas de comprensión que requieran relacionar varias oraciones.
+- Reforzar la escritura de oraciones completas en hiragana.
 
----
-
-## Resultado final
-
-**99/102 — 97.1 %**
-
-Excelente resultado. Se observa un avance importante en la comprensión de oraciones y textos. El siguiente objetivo será consolidar las partículas y trasladar con mayor frecuencia las construcciones en romaji al hiragana.
-
-**Estado:** Día 7 completado.
+**Fin de la evaluación del Día 7.**
